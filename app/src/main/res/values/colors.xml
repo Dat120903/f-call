@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF5722</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#F5F5F5</color>
+    <color name="call_background">#1A1A2E</color>
+    <color name="fcall_dark_blue">#0D1B2A</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="dialog_background">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_masked">#9E9E9E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="dark_gray">#616161</color>
+    
+    <!-- Menu Cards -->
+    <color name="card_customers">#4CAF50</color>
+    <color name="card_calls">#2196F3</color>
+    <color name="card_sms">#9C27B0</color>
+    <color name="card_settings">#607D8B</color>
+    
+    <!-- Call Colors -->
+    <color name="incoming_call">#4CAF50</color>
+    <color name="outgoing_call">#2196F3</color>
+    <color name="call_status">#78909C</color>
+    <color name="answer_button">#4CAF50</color>
+    <color name="reject_button">#F44336</color>
+    <color name="control_button">#455A64</color>
+    
+    <!-- Tag Colors -->
+    <color name="tag_no_answer">#9E9E9E</color>
+    <color name="tag_callback">#FF9800</color>
+    <color name="tag_closed">#4CAF50</color>
+    <color name="tag_rejected">#F44336</color>
+    <color name="tag_wrong">#795548</color>
+    <color name="tag_interested">#03A9F4</color>
+    
+    <!-- Recording -->
+    <color name="recording_dot">#F44336</color>
+    <color name="recording_text">#FFCDD2</color>
+    <color name="recording_bg">#33F44336</color>
+    
+    <!-- Status -->
+    <color name="status_online">#4CAF50</color>
+    <color name="status_offline">#F44336</color>
+    <color name="status_busy">#FF9800</color>
+</resources>

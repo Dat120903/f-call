@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/dialog_background"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Kết quả cuộc gọi"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="Chọn trạng thái để chuyển khách tiếp theo"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+    <!-- Tag Buttons Grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="vertical">
+
+        <!-- Row 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- No Answer -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNoAnswer"
+                style="@style/TagButton"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/tag_no_answer"
+                android:text="❌\nKhông nghe"
+                android:textAllCaps="false" />
+
+            <!-- Callback -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCallback"
+                style="@style/TagButton"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/tag_callback"
+                android:text="📞\nHẹn gọi lại"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <!-- Row 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Closed (Success) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnClosed"
+                style="@style/TagButton"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/tag_closed"
+                android:text="✅\nChốt đơn"
+                android:textAllCaps="false" />
+
+            <!-- Rejected -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRejected"
+                style="@style/TagButton"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/tag_rejected"
+                android:text="👎\nTừ chối"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <!-- Row 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Wrong Number -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWrongNumber"
+                style="@style/TagButton"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/tag_wrong"
+                android:text="⚠️\nSai số"
+                android:textAllCaps="false" />
+
+            <!-- Interested -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnInterested"
+                style="@style/TagButton"
+                android:layout_width="0dp"
+                android:layout_height="80dp"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/tag_interested"
+                android:text="💡\nQuan tâm"
+                android:textAllCaps="false" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Notes Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Ghi chú (tùy chọn)">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textMultiLine"
+            android:maxLines="3" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

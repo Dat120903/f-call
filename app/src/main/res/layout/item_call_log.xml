@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingVertical="12dp"
+    android:paddingHorizontal="16dp"
+    android:background="?attr/selectableItemBackground"
+    android:gravity="center_vertical">
+
+    <!-- Icon Call Type (Incoming/Outgoing/Missed) -->
+    <ImageView
+        android:id="@+id/ivType"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@android:drawable/sym_call_outgoing"
+        app:tint="#757575"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_circle_grey_light"
+        android:padding="8dp"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvCustomerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nguyễn Thành Đạt"
+            android:textColor="#212121"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <TextView
+            android:id="@+id/tvPhoneNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="097692****"
+            android:textColor="#757575"
+            android:textSize="13sp"
+            android:layout_marginTop="2dp"/>
+            
+        <LinearLayout 
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+            
+            <TextView
+                android:id="@+id/tvTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10:30, Hôm nay"
+                android:textColor="#78909C"
+                android:textSize="12sp"/>
+                
+            <TextView
+                android:id="@+id/tvDuration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" • 1m 30s"
+                android:textColor="#78909C"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/sbProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:max="100"
+            android:progress="0"
+            android:paddingStart="0dp"
+            android:paddingEnd="0dp"
+            android:visibility="gone"
+            android:progressBackgroundTint="#BDBDBD"
+            android:thumbTint="#FF9800"
+            android:progressTint="#FF9800"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/btnCall"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_circle_grey_light"
+        android:backgroundTint="#E3F2FD"
+        android:gravity="center"
+        android:layout_marginEnd="8dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@android:drawable/sym_action_call"
+            app:tint="#2196F3"/>
+    </LinearLayout>
+
+    <!-- Audio Player Controls -->
+    <LinearLayout
+        android:id="@+id/audioPlayerContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:visibility="gone">
+        
+        <!-- Play/Pause Button -->
+        <ImageView
+            android:id="@+id/btnPlayPause"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@android:drawable/ic_media_play"
+            android:background="@drawable/bg_circle_grey_light"
+            android:backgroundTint="#E8F5E9"
+            android:padding="8dp"
+            app:tint="#4CAF50"/>
+            
+        <!-- Time Display (shown when playing) -->
+        <TextView
+            android:id="@+id/tvAudioTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0:00 / 0:00"
+            android:textColor="#78909C"
+            android:textSize="11sp"
+            android:layout_marginStart="6dp"
+            android:visibility="gone"/>
+    </LinearLayout>
+
+
+</LinearLayout>

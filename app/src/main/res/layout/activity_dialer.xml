@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Phone Number Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Số điện thoại">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etPhoneNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="phone"
+            android:textSize="24sp"
+            android:gravity="center" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Number Pad -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="24dp"
+        android:columnCount="3"
+        android:rowCount="4">
+
+        <Button android:id="@+id/btn1" android:text="1" style="@style/DialerButton" />
+        <Button android:id="@+id/btn2" android:text="2" style="@style/DialerButton" />
+        <Button android:id="@+id/btn3" android:text="3" style="@style/DialerButton" />
+        <Button android:id="@+id/btn4" android:text="4" style="@style/DialerButton" />
+        <Button android:id="@+id/btn5" android:text="5" style="@style/DialerButton" />
+        <Button android:id="@+id/btn6" android:text="6" style="@style/DialerButton" />
+        <Button android:id="@+id/btn7" android:text="7" style="@style/DialerButton" />
+        <Button android:id="@+id/btn8" android:text="8" style="@style/DialerButton" />
+        <Button android:id="@+id/btn9" android:text="9" style="@style/DialerButton" />
+        <Button android:id="@+id/btnStar" android:text="*" style="@style/DialerButton" />
+        <Button android:id="@+id/btn0" android:text="0" style="@style/DialerButton" />
+        <Button android:id="@+id/btnHash" android:text="#" style="@style/DialerButton" />
+    </GridLayout>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/btnBackspace"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_avatar_circle"
+            android:src="@drawable/ic_keypad"
+            android:contentDescription="Xóa" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnCall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:src="@drawable/ic_call"
+            app:backgroundTint="@color/answer_button" />
+
+    </LinearLayout>
+
+</LinearLayout>

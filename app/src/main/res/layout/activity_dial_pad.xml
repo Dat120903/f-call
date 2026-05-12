@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <!-- Header -->
+    <View
+        android:id="@+id/headerBg"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@drawable/bg_header_gradient"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="24dp"
+        android:padding="12dp"
+        android:src="@drawable/ic_back"
+        app:tint="@color/white"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quay số"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/btnBack"
+        app:layout_constraintTop_toTopOf="@id/btnBack"
+        app:layout_constraintBottom_toBottomOf="@id/btnBack" />
+
+    <!-- Phone Number Display -->
+    <TextView
+        android:id="@+id/tvPhoneNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:hint="Nhập số điện thoại"
+        android:maxLines="1"
+        android:text=""
+        android:textColor="#333333"
+        android:textSize="28sp"
+        android:fontFamily="sans-serif-medium"
+        app:layout_constraintTop_toBottomOf="@id/headerBg" />
+
+    <!-- Customer Suggestions (Hidden until typing) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCustomerSuggestions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        android:maxHeight="120dp"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintTop_toBottomOf="@id/tvPhoneNumber"
+        app:layout_constraintBottom_toTopOf="@id/llUssdButtons" />
+
+    <!-- Quick USSD Buttons -->
+    <LinearLayout
+        android:id="@+id/llUssdButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/rvCustomerSuggestions">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCheckBalance"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="💰 Số dư"
+            android:textColor="#1565C0"
+            android:textSize="12sp"
+            app:backgroundTint="#E3F2FD"
+            app:cornerRadius="12dp"
+            app:strokeColor="#1565C0"
+            app:strokeWidth="1dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTopUp"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="💳 Nạp tiền"
+            android:textColor="#2E7D32"
+            android:textSize="12sp"
+            app:backgroundTint="#E8F5E9"
+            app:cornerRadius="12dp"
+            app:strokeColor="#2E7D32"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+
+    <!-- Dial Pad Grid -->
+    <GridLayout
+        android:id="@+id/dialPad"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="24dp"
+        android:columnCount="3"
+        android:rowCount="4"
+        app:layout_constraintTop_toBottomOf="@id/llUssdButtons"
+        app:layout_constraintBottom_toTopOf="@id/llBottomRow">
+
+        <!-- Row 1 -->
+        <TextView android:id="@+id/btn1" style="@style/DialPadButton" android:text="1" />
+        <TextView android:id="@+id/btn2" style="@style/DialPadButton" android:text="2" />
+        <TextView android:id="@+id/btn3" style="@style/DialPadButton" android:text="3" />
+
+        <!-- Row 2 -->
+        <TextView android:id="@+id/btn4" style="@style/DialPadButton" android:text="4" />
+        <TextView android:id="@+id/btn5" style="@style/DialPadButton" android:text="5" />
+        <TextView android:id="@+id/btn6" style="@style/DialPadButton" android:text="6" />
+
+        <!-- Row 3 -->
+        <TextView android:id="@+id/btn7" style="@style/DialPadButton" android:text="7" />
+        <TextView android:id="@+id/btn8" style="@style/DialPadButton" android:text="8" />
+        <TextView android:id="@+id/btn9" style="@style/DialPadButton" android:text="9" />
+
+        <!-- Row 4 -->
+        <TextView android:id="@+id/btnStar" style="@style/DialPadButton" android:text="*" />
+        <TextView android:id="@+id/btn0" style="@style/DialPadButton" android:text="0" />
+        <TextView android:id="@+id/btnHash" style="@style/DialPadButton" android:text="#" />
+
+    </GridLayout>
+
+    <!-- Bottom Row: Delete + Call -->
+    <LinearLayout
+        android:id="@+id/llBottomRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="32dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Spacer -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- Call Button -->
+        <ImageView
+            android:id="@+id/btnCall"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_circle_green"
+            android:padding="20dp"
+            android:src="@drawable/ic_call"
+            app:tint="@color/white"
+            android:elevation="4dp" />
+
+        <!-- Delete Button -->
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="72dp"
+            android:layout_weight="1">
+            <ImageView
+                android:id="@+id/btnDelete"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:padding="8dp"
+                android:src="@drawable/ic_backspace"
+                app:tint="#666666" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

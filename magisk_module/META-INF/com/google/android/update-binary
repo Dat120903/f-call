@@ -1,0 +1,4 @@
+#!/sbin/sh
+# Standard Magisk module update-binary script
+[ -f /data/adb/magisk/util_functions.sh ] && . /data/adb/magisk/util_functions.sh || exit 1
+install_module

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">F-Call</string>
+    <string name="app_version">v2.0.1</string>
+    <string name="accessibility_description">Hỗ trợ bảo mật cuộc gọi và hiển thị giao diện phủ (Overlay).</string>
+    
+    <!-- Main Screen -->
+    <string name="customers">Khách hàng</string>
+    <string name="call_history">Lịch sử gọi</string>
+    <string name="messages">Tin nhắn</string>
+    <string name="settings">Cài đặt</string>
+    
+    <!-- Call Screen -->
+    <string name="incoming_call">Cuộc gọi đến</string>
+    <string name="outgoing_call">Cuộc gọi đi</string>
+    <string name="connecting">Đang kết nối...</string>
+    <string name="on_call">Đang gọi</string>
+    <string name="call_ended">Cuộc gọi đã kết thúc</string>
+    <string name="answer">Trả lời</string>
+    <string name="reject">Từ chối</string>
+    <string name="end_call">Kết thúc</string>
+    <string name="mute">Tắt mic</string>
+    <string name="speaker">Loa ngoài</string>
+    <string name="keypad">Bàn phím</string>
+    <string name="recording">Đang ghi âm</string>
+    
+    <!-- Quick Tag -->
+    <string name="call_result">Kết quả cuộc gọi</string>
+    <string name="select_status">Chọn trạng thái để chuyển khách tiếp theo</string>
+    <string name="no_answer">Không nghe</string>
+    <string name="callback">Hẹn gọi lại</string>
+    <string name="closed">Chốt đơn</string>
+    <string name="rejected">Từ chối</string>
+    <string name="wrong_number">Sai số</string>
+    <string name="interested">Quan tâm</string>
+    <string name="notes_hint">Ghi chú (tùy chọn)</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">Yêu cầu quyền truy cập</string>
+    <string name="permission_denied">Quyền bị từ chối</string>
+    <string name="grant_permission">Cấp quyền</string>
+    <string name="open_settings">Mở Cài đặt</string>
+    <string name="continue_text">Tiếp tục</string>
+    <string name="cancel">Hủy</string>
+    <string name="exit">Thoát</string>
+    <string name="agree">Đồng ý</string>
+    
+    <!-- Default Dialer -->
+    <string name="set_default_dialer">Đặt làm App gọi điện mặc định</string>
+    <string name="set_default_sms">Đặt làm App SMS mặc định</string>
+    
+    <!-- Status -->
+    <string name="connected">Đã kết nối</string>
+    <string name="offline">Mất kết nối</string>
+    <string name="sale_label">Sale:</string>
+    
+    <!-- Notifications -->
+    <string name="channel_call">Cuộc gọi</string>
+    <string name="channel_recording">Ghi âm cuộc gọi</string>
+    <string name="channel_sms">Tin nhắn SMS</string>
+    <string name="channel_sync">Đồng bộ dữ liệu</string>
+    
+    <!-- Accessibility -->
+    <string name="accessibility_service_description">F-Call cần quyền Trợ năng để ghi âm cuộc gọi chất lượng tốt nhất.</string>
+    <string name="unknown_number">Số lạ</string>
+</resources>

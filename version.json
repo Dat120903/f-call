@@ -1,0 +1,9 @@
+{
+    "version": "2.1.7",
+    "build": "218",
+    "date": "2026-05-11",
+    "content": "v2.1.7 - Sửa lỗi ứng dụng\n• Sửa lỗi thoát ứng dụng (BadTokenException) khi kết thúc cuộc gọi.\n• Sửa lỗi gọi nhầm khách hàng (hiển thị sai tên khách) khi gọi liên tiếp trong vòng 30 giây.",
+    "downloadUrl": "http://103.98.151.188:3002/FCall_Modulev1.zip",
+    "apkUrl": "http://103.98.151.188:3002/download/fcall-2.1.7.apk",
+    "forceUpdate": false
+}

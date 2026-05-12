@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_security_gradient"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none">
+
+        <!-- Card Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card_white"
+            android:elevation="10dp"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_margin="4dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_security_lock"
+                app:tint="#2196F3" />
+
+            <TextView
+                android:id="@+id/tvSecurityTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Bảo Mật Thiết Bị"
+                android:textColor="#212121"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"/>
+                
+            <TextView
+                android:id="@+id/tvPrivacyWarning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#FFF3E0"
+                android:padding="8dp"
+                android:text="⚠️ CẢNH BÁO: Hiện tại tin nhắn đang bị LỘ trong app hệ thống. Hãy đặt F-Call làm SMS mặc định bên dưới để ẩn hoàn toàn."
+                android:textColor="#E65100"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:visibility="gone"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Vui lòng bật đủ các quyền dưới đây để đảm bảo F-Call hoạt động ẩn danh &amp; an toàn."
+                android:textColor="#757575"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/btnCheckUpdate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="24dp"
+                android:text="Kiểm tra bản cập nhật mới"
+                android:textColor="#2196F3"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:background="?attr/selectableItemBackground" />
+
+            <!-- Checklist -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                android:id="@+id/tvCheckDialer"
+                android:text="[ ] Đặt làm Phone mặc định (Để nhận cuộc gọi)"
+                android:textColor="#F44336"
+                android:textSize="15sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="8dp"
+                android:visibility="visible"/>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+
+            <TextView
+                android:id="@+id/tvCheckSms"
+                android:text="[ ] SMS mặc định (Để ẩn tin nhắn)"
+                android:textColor="#F44336"
+                android:textSize="15sp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingVertical="8dp"
+                android:visibility="visible"/>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+
+                <TextView
+                    android:id="@+id/tvCheckAccessibility"
+                    android:text="[ ] Trợ năng (Khóa thanh trạng thái)"
+                    android:textColor="#F44336"
+                    android:textSize="15sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"/>
+                    
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+                
+                <TextView
+                    android:id="@+id/tvCheckOverlay"
+                    android:text="[ ] Hiển thị trên ứng dụng khác"
+                    android:textColor="#F44336"
+                    android:textSize="15sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"/>
+                    
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+                
+                <TextView
+                    android:id="@+id/tvCheckNotification"
+                    android:text="[ ] Truy cập thông báo"
+                    android:textColor="#F44336"
+                    android:textSize="15sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"/>
+                    
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+                
+                <TextView
+                    android:id="@+id/tvCheckStorage"
+                    android:text="[ ] Truy cập bộ nhớ"
+                    android:textColor="#F44336"
+                    android:textSize="15sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"/>
+                    
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+                
+                <TextView
+                    android:id="@+id/tvCheckContacts"
+                    android:text="[ ] Truy cập Danh bạ"
+                    android:textColor="#F44336"
+                    android:textSize="15sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"/>
+                    
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+                
+                <TextView
+                    android:id="@+id/tvCheckPhone"
+                    android:text="[ ] Trạng thái điện thoại"
+                    android:textColor="#F44336"
+                    android:textSize="15sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"/>
+    
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE"/>
+    
+                <TextView
+                    android:id="@+id/tvCheckRecording"
+                    android:text="[ ] Quyền Siêu người dùng (Magisk)"
+                    android:textColor="#F44336"
+                    android:textSize="15sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingVertical="8dp"/>
+    
+            </LinearLayout>
+    
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnFixNow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:background="@drawable/bg_btn_gradient_blue"
+                android:text="CỐ ĐỊNH &amp; CẤP QUYỀN"
+                android:textColor="#FFFFFF"
+                android:paddingVertical="12dp"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+    
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

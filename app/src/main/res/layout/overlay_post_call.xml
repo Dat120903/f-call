@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B3000000"
+    android:clickable="true"
+    android:focusable="true">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="KẾT QUẢ CUỘC GỌI"
+                android:textColor="#0D47A1"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvCustomerNamePost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="Khách hàng"
+                android:textColor="#546E7A"
+                android:textSize="16sp" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:columnCount="2"
+                android:rowCount="3">
+
+                <!-- 1 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNoAnswer"
+                    style="@style/TagButton"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="6dp"
+                    android:backgroundTint="#F5F5F5"
+                    android:textColor="#000000"
+                    android:text="Không nghe"
+                    app:icon="@drawable/ic_call_end"
+                    app:iconTint="#EF5350"
+                    app:iconGravity="textStart"/>
+
+                <!-- 2 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCallback"
+                    style="@style/TagButton"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="6dp"
+                    android:backgroundTint="#F5F5F5"
+                    android:textColor="#000000"
+                    android:text="Gọi lại sau"
+                    app:icon="@drawable/ic_call"
+                    app:iconTint="#FFA726"
+                    app:iconGravity="textStart"/>
+
+                <!-- 3 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnClosed"
+                    style="@style/TagButton"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="6dp"
+                    android:backgroundTint="#E8F5E9"
+                    android:textColor="#2E7D32"
+                    android:text="CHỐT ĐƠN"
+                    app:icon="@drawable/ic_check_circle"
+                    app:iconTint="#4CAF50"
+                    app:iconGravity="textStart"/>
+
+                <!-- 4 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRejected"
+                    style="@style/TagButton"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="6dp"
+                    android:backgroundTint="#F5F5F5"
+                    android:textColor="#000000"
+                    android:text="Từ chối"
+                    app:icon="@drawable/ic_block"
+                    app:iconTint="#78909C"
+                    app:iconGravity="textStart"/>
+
+                <!-- 5 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnWrongNumber"
+                    style="@style/TagButton"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="6dp"
+                    android:backgroundTint="#F5F5F5"
+                    android:textColor="#000000"
+                    android:text="Sai số"
+                    app:icon="@drawable/ic_error"
+                    app:iconTint="#546E7A"
+                    app:iconGravity="textStart"/>
+
+                <!-- 6 -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnInterested"
+                    style="@style/TagButton"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"
+                    android:layout_margin="6dp"
+                    android:backgroundTint="#E3F2FD"
+                    android:textColor="#0277BD"
+                    android:text="Quan tâm"
+                    app:icon="@drawable/ic_star"
+                    app:iconTint="#29B6F6"
+                    app:iconGravity="textStart"/>
+
+            </GridLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

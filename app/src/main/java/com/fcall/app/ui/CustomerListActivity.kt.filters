@@ -1,0 +1,52 @@
+
+    private fun setupFilters() {
+        val filters = mapOf(
+            R.id.filterAll to null,
+            R.id.filterNew to com.fcall.app.data.model.CustomerStatus.NEW,
+            R.id.filterCallback to com.fcall.app.data.model.CustomerStatus.CALLBACK,
+            R.id.filterInterested to com.fcall.app.data.model.CustomerStatus.INTERESTED,
+            R.id.filterClosed to com.fcall.app.data.model.CustomerStatus.CLOSED,
+            R.id.filterNoAnswer to com.fcall.app.data.model.CustomerStatus.NO_ANSWER,
+            R.id.filterRejected to com.fcall.app.data.model.CustomerStatus.REJECTED,
+            R.id.filterWrong to com.fcall.app.data.model.CustomerStatus.WRONG_NUMBER
+        )
+        
+        filters.forEach { (viewId, status) ->
+            findViewById<android.view.View>(viewId)?.setOnClickListener {
+                currentFilter = status
+                updateFilterUI(viewId)
+                applyFilter()
+            }
+        }
+    }
+    
+    private fun updateFilterUI(selectedId: Int) {
+        val ids = listOf(
+            R.id.filterAll, R.id.filterNew, R.id.filterCallback, 
+            R.id.filterInterested, R.id.filterClosed, R.id.filterNoAnswer, 
+            R.id.filterRejected, R.id.filterWrong
+        )
+        
+        ids.forEach { id ->
+            val view = findViewById<android.widget.TextView>(id) ?: return@forEach
+            if (id == selectedId) {
+                view.backgroundTintList = android.content.res.ColorStateList.valueOf(android.graphics.Color.parseColor("#2196F3"))
+                view.setTextColor(android.graphics.Color.WHITE)
+            } else {
+                view.backgroundTintList = android.content.res.ColorStateList.valueOf(android.graphics.Color.parseColor("#E0E0E0"))
+                view.setTextColor(android.graphics.Color.parseColor("#333333"))
+            }
+        }
+    }
+    
+    private fun applyFilter() {
+        val filtered = if (currentFilter == null) {
+            allCustomers
+        } else {
+            allCustomers.filter { it.status == currentFilter }
+        }
+        
+        adapter.updateData(filtered)
+        findViewById<android.view.View>(R.id.tvEmpty)?.visibility = 
+            if (filtered.isEmpty()) android.view.View.VISIBLE else android.view.View.GONE
+    }

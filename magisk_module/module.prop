@@ -1,0 +1,6 @@
+id=fcall_system_app
+name=F-Call System App
+version=v2.1.7
+versionCode=218
+author=FCorp
+description=F-Call CRM v2.1.7 - Fix BadTokenException crash + Fix wrong customer called

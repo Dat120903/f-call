@@ -1,0 +1,43 @@
+# Build
+.gradle/
+build/
+app/build/
+*.tar.gz
+build_part_*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+local.properties
+
+# Environments
+.venv/
+__pycache__/
+
+# Release zips & APKs (quá lớn)
+*.zip
+*.apk
+upload_payload.zip
+
+# Temp folders
+temp_*/
+inspect_*/
+old_module_extracted/
+debug_module/
+magisk_module_temp/
+BCR-master/
+
+# Dex/String dumps
+v*_*.txt
+*_strings.txt
+*_manifest.txt
+new_manifest.txt
+old_manifest.txt
+server_logs*.txt
+
+# fcall-admin
+fcall-admin/node_modules/
+fcall-admin/.next/
+fcall-admin/next_build*.tar.gz
+fcall-admin-deploy/
